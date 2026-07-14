@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.7z
+*.txt
+dataset.parquet
+dataset_info.json
